@@ -4,7 +4,7 @@
 #   Rscript template/R/T1_load_qc.R template/config/<file>.yaml
 #
 # Input types (config input$type):
-#   cellranger  path = a Cell Ranger outs/filtered_feature_bc_matrix folder (from arc/)
+#   cellranger  path = a Cell Ranger outs/filtered_feature_bc_matrix folder (from hpc/)
 #   dge_txt     path = a gene x cell text matrix like the GEO files (gene names repaired)
 # Samples are merged on the union of genes (a gene missing from a sample = 0 counts).
 # Filters: genes per cell, % mitochondrial reads, genes seen in >= N cells; doublets

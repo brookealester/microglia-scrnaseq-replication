@@ -1,5 +1,5 @@
 # =========================================================================================
-# Sham vs mTBI, whole-brain FACS-sorted microglia, 10x (Cell Ranger on ARC, see arc/).
+# Sham vs mTBI, whole-brain FACS-sorted microglia, 10x (Cell Ranger on a cluster, see hpc/).
 # Copy this file, fill in the sample sheet, and run:
 #   Rscript template/run_template.R template/config/my_study.yaml
 # Paths are relative to the MicrogliaSingleCell project folder.

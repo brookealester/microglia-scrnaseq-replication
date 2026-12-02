@@ -6,7 +6,7 @@ left out of clustering, mouse-driven clusters flagged, and the mouse (not the ce
 statistics.
 
 ```
-FASTQs --(arc/: Cell Ranger on ARC)--> filtered_feature_bc_matrix per mouse
+FASTQs --(hpc/: Cell Ranger on a cluster)--> filtered_feature_bc_matrix per mouse
        --T1--> QC + doublets --T2--> clusters, non-microglia removed
        --T3--> each cell named with the paper's states (mapped onto our replication)
        --T4--> Sham vs mTBI: state proportions (propeller) + pseudobulk DESeq2 per state
