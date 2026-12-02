@@ -38,7 +38,7 @@ Large intermediate objects (Seurat `.rds`, up to ~1 GB) go to a work folder outs
 | 05 | `05_cluster_markers.R` | Cluster markers (>= 1.5-fold, BH p < 1e-4); proposed match to paper clusters; mouse/batch flags; sex-gene check | Done (2.9 min) | Matched 2a, 2b, 2c, 4, 7, 8, 9, Mono/Mac; not 1, 6; 3 vs 5 unclear (see below) |
 | 06 | `06_figure_panels.R` | Figure panels 1B, 1C, 1E-G on the final tSNE (paper's YlOrBr scale; fold change vs paper per gene) | Done (~3 min) | Yes for layout, canonical genes and cluster genes; fold changes see below |
 | 07 | `07_proportions.R` | % cells per cluster by condition (Fig 1D) with two-way ANOVA + Tukey (paper) and propeller (per-mouse); proportion of sample counts for Ms4a7/Ccr1/Ms4a6c (Fig 2C) | Done (~1 min) | Yes: same age/injury pattern as Fig 1D; Ms4a7 microglia signal at E14.5 (Fig 2C) |
-| 08 | `hpc/` + `template/` | Reusable template for later: Cell Ranger on a Slurm cluster (`hpc/README_ARC.md`); R template T1-T4 (QC, cleaning, mapping to the paper's states, propeller + pseudobulk DESeq2; `template/README.md`) | R template done and rehearsed; Cell Ranger rehearsal in progress | Rehearsal (Saline vs LPC) recovers the known result: interferon state 9 8x higher after LPC (FDR 0.001) |
+| 08 | `hpc/` + `template/` | Reusable template for later: Cell Ranger on a Slurm cluster (`hpc/README_HPC.md`); R template T1-T4 (QC, cleaning, mapping to the paper's states, propeller + pseudobulk DESeq2; `template/README.md`) | R template done and rehearsed; Cell Ranger rehearsal in progress | Rehearsal (Saline vs LPC) recovers the known result: interferon state 9 8x higher after LPC (FDR 0.001) |
 
 ## Software versions (reproducibility)
 
