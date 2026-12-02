@@ -1,0 +1,48 @@
+# =========================================================================================
+# Sham vs mTBI, whole-brain FACS-sorted microglia, 10x (Cell Ranger on ARC, see arc/).
+# Copy this file, fill in the sample sheet, and run:
+#   Rscript template/run_template.R template/config/my_study.yaml
+# Paths are relative to the MicrogliaSingleCell project folder.
+# =========================================================================================
+
+project_name: "Sham vs mTBI microglia"
+results_dir: "template/results_sham_vs_mtbi"
+work_dir: "WORK_DIR/sham_vs_mtbi"          # WORK_DIR = project work folder (scripts/_helpers.R)
+seed: 2019
+
+input:
+  # columns: sample_id, path (Cell Ranger outs/filtered_feature_bc_matrix folder), group, sex, batch
+  sample_sheet: "template/config/samples_sham_vs_mtbi.csv"
+  type: "cellranger"
+
+groups:
+  column: "group"
+  reference: "Sham"
+  comparison: "mTBI"
+
+qc:
+  min_genes_per_cell: 500  # 10x v3; check the QC violin plot before trusting this
+  max_pct_mito: 10
+  min_cells_per_gene: 10
+  remove_doublets: true
+
+clustering:
+  n_hvg: 2000
+  n_pcs: 30
+  resolution: 0.8
+  exclude_technical_genes: true
+  remove_contaminants: true
+  keep_monomac: true
+
+reference:
+  rds: "WORK_DIR/04_round2.rds"
+  exclude_samples: []
+  max_cells: 30000
+  min_prediction_score: 0.5
+
+compare:
+  min_cells_per_sample_label: 10
+  min_samples_per_group: 2
+  covariates: [sex]                # include if both sexes are used; batch too if mice were processed on different days
+  padj_cutoff: 0.05
+  fold_change_cutoff: 1.5

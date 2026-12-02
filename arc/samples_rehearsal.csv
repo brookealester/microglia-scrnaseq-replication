@@ -1,0 +1,2 @@
+sample_id,fastq_dir,fastq_prefix,group,sex
+neuron_1k_v3,data/fastq/neuron_1k_v3_fastqs,neuron_1k_v3,rehearsal,unknown

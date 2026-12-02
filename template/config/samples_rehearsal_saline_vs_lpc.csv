@@ -1,0 +1,7 @@
+sample_id,path,group,sex,batch
+P100_M_SALINE_A3,data/raw_geo/GSM3442041_P100_M_SALINE_A3.dge.txt.gz,Saline,male,A
+P100_M_SALINE_A5,data/raw_geo/GSM3442042_P100_M_SALINE_A5.dge.txt.gz,Saline,male,A
+P100_M_SALINE_B9,data/raw_geo/GSM3442043_P100_M_SALINE_B9.dge.txt.gz,Saline,male,B
+P100_M_LPC_A4,data/raw_geo/GSM3442044_P100_M_LPC_A4.dge.txt.gz,LPC,male,A
+P100_M_LPC_A6,data/raw_geo/GSM3442045_P100_M_LPC_A6.dge.txt.gz,LPC,male,A
+P100_M_LPC_B10,data/raw_geo/GSM3442046_P100_M_LPC_B10.dge.txt.gz,LPC,male,B

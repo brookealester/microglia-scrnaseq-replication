@@ -1,0 +1,49 @@
+# =========================================================================================
+# Rehearsal of the Sham vs mTBI template on Hammond et al. 2019 data:
+# 3 saline-injected vs 3 LPC-injured mice (white matter, P100 males, 10x v2).
+# Known answer: the interferon-responsive cluster (paper cluster 9) expands after LPC.
+#   Rscript template/run_template.R template/config/rehearsal_saline_vs_lpc.yaml
+# Paths are relative to the MicrogliaSingleCell project folder.
+# =========================================================================================
+
+project_name: "Rehearsal: Saline vs LPC white matter (Hammond 2019)"
+results_dir: "template/results_rehearsal"
+work_dir: "WORK_DIR/template_rehearsal"   # large objects; WORK_DIR = project work folder (scripts/_helpers.R)
+seed: 2019
+
+input:
+  sample_sheet: "template/config/samples_rehearsal_saline_vs_lpc.csv"
+  type: "dge_txt"          # "cellranger" (a filtered_feature_bc_matrix folder per sample) or "dge_txt"
+
+groups:
+  column: "group"
+  reference: "Saline"      # positive log2FC = higher in comparison
+  comparison: "LPC"
+
+qc:
+  min_genes_per_cell: 650  # paper's cutoff (10x v2); for 10x v3 data 500-1000 is typical
+  max_pct_mito: 10         # null to skip
+  min_cells_per_gene: 10
+  remove_doublets: true    # scDblFinder, per sample
+
+clustering:
+  n_hvg: 2000
+  n_pcs: 30
+  resolution: 0.8
+  exclude_technical_genes: true   # sex, Gm/pseudogenes, ribosomal, mito, dissociation-stress genes
+  remove_contaminants: true       # drop clusters scoring as neurons, astrocytes, etc.
+  keep_monomac: true              # keep monocyte/macrophage clusters (flagged, not removed)
+
+reference:                        # map cells onto the Hammond 2019 replication (steps 04-05)
+  rds: "WORK_DIR/04_round2.rds"
+  exclude_samples: [P100_M_SALINE_A3, P100_M_SALINE_A5, P100_M_SALINE_B9,
+                    P100_M_LPC_A4, P100_M_LPC_A6, P100_M_LPC_B10]   # rehearsal mice are in the reference; leave them out
+  max_cells: 30000                # random subsample of the reference, for memory
+  min_prediction_score: 0.5       # below this a cell is "unassigned"
+
+compare:
+  min_cells_per_sample_label: 10  # pseudobulk: skip sample/label combinations with fewer cells
+  min_samples_per_group: 2
+  covariates: []                  # e.g. [sex, batch]; used only if they vary across samples
+  padj_cutoff: 0.05
+  fold_change_cutoff: 1.5

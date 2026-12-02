@@ -1,0 +1,9 @@
+label,tested,n_mice,n_cells,genes_tested,DEGs_up,DEGs_down,top_up,top_down
+2a,FALSE,0,,,,,,
+2b,FALSE,1,,,,,,
+2c,FALSE,0,,,,,,
+7 (adult),TRUE,6,2140,8687,0,0,"",""
+8,TRUE,4,94,1430,1,0,Ifi27l2a,""
+9,TRUE,6,1592,8473,14,2,"Ccl5, Gas6, Zfos1, Rpl22l1, Rps18, Rpl23","Rgs2, P2ry12"
+aged IFN-low,TRUE,6,942,6113,2,2,"Gas6, Ddit4","Spp1, Cd74"
+Mono/Mac,FALSE,0,,,,,,

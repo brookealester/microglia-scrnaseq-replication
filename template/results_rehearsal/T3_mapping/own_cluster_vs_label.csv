@@ -1,0 +1,44 @@
+cluster,label,N
+0,7 (adult),1039
+0,aged IFN-low,100
+0,8,30
+0,unassigned,11
+1,aged IFN-low,538
+1,9,244
+1,7 (adult),124
+1,unassigned,51
+1,8,27
+2,7 (adult),699
+2,aged IFN-low,39
+2,unassigned,4
+2,8,3
+3,9,354
+3,unassigned,103
+3,8,37
+3,aged IFN-low,33
+4,9,390
+4,aged IFN-low,19
+4,unassigned,5
+5,9,275
+5,aged IFN-low,70
+5,unassigned,15
+5,8,3
+5,7 (adult),2
+6,7 (adult),276
+6,aged IFN-low,74
+6,unassigned,6
+6,8,1
+6,9,1
+7,9,197
+7,aged IFN-low,68
+7,unassigned,2
+7,8,1
+8,9,109
+8,Mono/Mac,6
+9,unassigned,27
+9,2b,25
+9,9,22
+9,8,1
+9,aged IFN-low,1
+9,2a,1
+9,2c,1

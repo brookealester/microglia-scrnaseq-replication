@@ -1,0 +1,11 @@
+cluster,n_cells,n_mice,top_mouse,top_mouse_pct,flag
+0,1180,5,P100_M_SALINE_A5,43.8,""
+1,984,6,P100_M_LPC_A6,54.1,one mouse >= 50%
+2,745,6,P100_M_SALINE_A3,42.3,""
+3,527,6,P100_M_LPC_A4,63.6,one mouse >= 50%
+4,414,6,P100_M_LPC_A4,68.6,one mouse >= 50%
+5,365,4,P100_M_LPC_B10,88.8,one mouse >= 50%
+6,358,6,P100_M_SALINE_B9,88.5,one mouse >= 50%
+7,268,6,P100_M_SALINE_A3,60.4,one mouse >= 50%
+8,115,5,P100_M_LPC_A4,60,one mouse >= 50%
+9,78,5,P100_M_LPC_A6,33.3,""
