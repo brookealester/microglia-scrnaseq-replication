@@ -1,0 +1,7 @@
+stage,minutes
+loaded step 03 output,0.1
+"normalised, scaled, PCA",0.7
+clusters + UMAP,3.6
+tSNE,17.1
+silhouette scores,19.2
+figures,20

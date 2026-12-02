@@ -1,0 +1,31 @@
+grouping,group,mean_silhouette,cells_sampled
+round-1 cluster,9,0.004,264
+round-1 cluster,0,0.099,1026.33333333333
+round-1 cluster,5,0.073,365.333333333333
+round-1 cluster,7,0.023,316.333333333333
+round-1 cluster,3,0.097,392.333333333333
+round-1 cluster,2,-0.041,668
+round-1 cluster,12,0.065,191.333333333333
+round-1 cluster,4,0.016,388.666666666667
+round-1 cluster,11,0.215,190.333333333333
+round-1 cluster,16,0.132,60.3333333333333
+round-1 cluster,13,0.122,84
+round-1 cluster,1,0.051,762.666666666667
+round-1 cluster,15,0.08,66.6666666666667
+round-1 cluster,17,-0.03,55.3333333333333
+round-1 cluster,8,-0.118,310.666666666667
+round-1 cluster,6,-0.098,385.333333333333
+round-1 cluster,14,0.186,70.6666666666667
+round-1 cluster,18,-0.06,59.3333333333333
+round-1 cluster,10,0.075,257
+round-1 cluster,20,-0.074,17.6666666666667
+round-1 cluster,21,0.201,18.6666666666667
+round-1 cluster,19,0.185,42.6666666666667
+round-1 cluster,22,0.416,6.33333333333333
+10x chemistry (v1 vs v2),10x_v1,-0.063,2768
+10x chemistry (v1 vs v2),10x_v2,0.458,3232
+coarse cell type,Microglia,0.496,5739.66666666667
+coarse cell type,Neuron,0.194,137.333333333333
+coarse cell type,MonoMac,-0.004,98
+coarse cell type,ChoroidEpend,0.236,18.6666666666667
+coarse cell type,Endothelial,0.441,6.33333333333333

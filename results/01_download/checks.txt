@@ -1,0 +1,6 @@
+Samples on GEO:                  47
+Samples in Fig 1 set:            41   (paper: 41 mice)
+  males / females:               29 / 12   (paper: 29 / 12)
+  cells in files (before QC):    98,753
+  cells with >=650 genes:        80,356   (paper after all QC + removal of other cell types: 76,149)
+  genes per file (min-max):      11920 - 16442

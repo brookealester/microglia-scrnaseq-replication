@@ -1,0 +1,8 @@
+Cells (microglia + Mono/Mac):   77,915   paper: 76,149
+Round-2 clusters (res 0.8, 40 PCs, no batch correction): 15   paper: 13 + Mono/Mac
+Silhouette (mean of 3 x 6,000-cell subsamples):
+  PCA (no correction)    round-2 cluster           0.060
+  PCA (no correction)    10x chemistry             0.250
+  PCA (no correction)    condition (age/injury)   -0.031
+  PCA (no correction)    mouse (sample)           -0.075
+Total run time: 20.0 min (tSNE single-threaded)

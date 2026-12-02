@@ -1,0 +1,11 @@
+Cells in (after step 02):           80,356
+Round-1 clusters (res 0.8, 50 PCs): 23
+Clusters proposed for removal:      5 (14=Neuron, 15=Neuron, 20=Microglia, 21=ChoroidEpend, 22=Endothelial)
+Cells removed:                      2,441 (3.0%)
+Cells kept (microglia + Mono/Mac):  77,915   paper: 76,149   difference: +2.3%
+  of which Mono/Mac clusters:       1,370 (1.8%; paper: 0-3% per sample)
+Manual overrides applied:           yes
+Silhouette (50-PC space, mean of 3 x 6,000-cell subsamples):
+  round-1 cluster             0.039 (sd 0.001)
+  10x chemistry (v1 vs v2)    0.218 (sd 0.001)
+  coarse cell type            0.480 (sd 0.013)

@@ -1,0 +1,42 @@
+sample_id,cells_in_file,cells_ge650,condition,sex,experiment,chemistry,cells_after_qc,median_genes,median_UMI,median_pct_mt,pct_cells_mt_gt10,pct_doublets
+E14_F_B10,2732,2396,E14.5,female,Development_v1,10x_v1,2396,1120,2458.5,0.52,0.04,4.8
+E14_F_B12,4248,3679,E14.5,female,Development_v1,10x_v1,3679,1089,2237,0.43,0,5.98
+E14_F_B6,2553,2021,E14.5,female,Development_v1,10x_v1,2021,1059,2273,0.35,0,5.29
+E14_F_C1,2657,2422,E14.5,female,Development_v1,10x_v1,2422,1182,2740.5,0.31,0,5.24
+E14_M_B11,2242,1995,E14.5,male,Development_v1,10x_v1,1995,1105,2466,0.41,0,4.81
+E14_M_B7,3180,2260,E14.5,male,Development_v1,10x_v1,2260,989,1981,0.4,0,5.09
+E14_M_B8,2594,2103,E14.5,male,Development_v1,10x_v1,2103,1062,2235,0.27,0,5.09
+E14_M_B9,3906,2408,E14.5,male,Development_v1,10x_v1,2408,924.5,1695.5,0.46,0,5.19
+P4_F_A6,3649,2796,P4/P5,female,Development_v1,10x_v1,2796,918,1927,0.46,0,4.97
+P4_F_B3,3640,2583,P4/P5,female,Development_v1,10x_v1,2583,920,2013,0.19,0,5.61
+P4_F_B4,3627,2217,P4/P5,female,Development_v1,10x_v1,2217,875,1980,0.33,0,4.92
+P4_M_A4,3201,2120,P4/P5,male,Development_v1,10x_v1,2120,901,1872.5,0.4,0,4.81
+P4_M_A5,4289,3086,P4/P5,male,Development_v1,10x_v1,3086,890.5,1805,0.37,0,5.22
+P4_M_B5,4325,2552,P4/P5,male,Development_v1,10x_v1,2552,873.5,1904.5,0.2,0,5.21
+P5_F_A2,1188,907,P4/P5,female,Development_v1,10x_v1,907,890,2558,0.73,0,4.3
+P5_M_A1,1809,1509,P4/P5,male,Development_v1,10x_v1,1509,954,2351,0.64,0,4.37
+P30_Male_1,2138,1812,P30,male,Juvenile_Adult_Aged,10x_v2,1812,1057,1925.5,0.47,0,3.92
+P30_Male_2,1969,1747,P30,male,Juvenile_Adult_Aged,10x_v2,1747,1046,1904,0.48,0,2.46
+P30_male_3,3118,2668,P30,male,Juvenile_Adult_Aged,10x_v2,2668,1152,2295,0.5,0,2.32
+P30_male_4,2566,2451,P30,male,Juvenile_Adult_Aged,10x_v2,2451,1297,2679,0.44,0,2.12
+P100_Male_1,2092,1938,P100,male,Juvenile_Adult_Aged,10x_v2,1938,1085,1967,0.43,0,1.91
+P100_Male_2,1700,1565,P100,male,Juvenile_Adult_Aged,10x_v2,1565,1078,1973,0.43,0,2.68
+P100_female_1,1979,1781,P100,female,Juvenile_Adult_Aged,10x_v2,1781,1046,1894,0.45,0,1.91
+P100_female_2,1835,1718,P100,female,Juvenile_Adult_Aged,10x_v2,1718,1110,2049.5,0.44,0,2.1
+P100_female_3,2185,1864,P100,female,Juvenile_Adult_Aged,10x_v2,1864,1169,2299.5,0.48,0,2.58
+P100_female_4,3005,2577,P100,female,Juvenile_Adult_Aged,10x_v2,2577,1093,2118,0.52,0,2.37
+P100_male_3,2345,2102,P100,male,Juvenile_Adult_Aged,10x_v2,2102,1277,2590,0.5,0,3.14
+P100_male_4,2545,2263,P100,male,Juvenile_Adult_Aged,10x_v2,2263,1210,2423,0.5,0,2.25
+Old_male_1,1253,1118,P540,male,Juvenile_Adult_Aged,10x_v2,1118,1186.5,2328,0.46,0,3.4
+Old_male_2,903,822,P540,male,Juvenile_Adult_Aged,10x_v2,822,1151,2196.5,0.44,0,3.89
+Old_male_3,3014,2553,P540,male,Juvenile_Adult_Aged,10x_v2,2553,1110,2228,0.52,0,4.58
+Old_male_4,2907,2643,P540,male,Juvenile_Adult_Aged,10x_v2,2643,1188,2406,0.52,0,4.39
+P100_M_A1,2331,1894,Control WB,male,Injury,10x_v2,1894,902,1614,0.56,0,2.48
+P100_M_A2,2810,1991,Control WB,male,Injury,10x_v2,1991,846,1494,0.58,0,2.91
+P100_M_B5,2700,2620,Control WB,male,Injury,10x_v2,2620,1507,2921,0.46,0,3.17
+P100_M_SALINE_A3,1201,1131,Saline WM,male,Injury,10x_v2,1131,1144,2175,0.6,0,2.03
+P100_M_SALINE_A5,1071,975,Saline WM,male,Injury,10x_v2,975,1147,2247,0.63,0.1,1.44
+P100_M_SALINE_B9,452,404,Saline WM,male,Injury,10x_v2,404,1035,1943.5,0.61,0,1.24
+P100_M_LPC_A4,1150,1109,LPC WM,male,Injury,10x_v2,1109,1370,3357,0.74,0,4.33
+P100_M_LPC_A6,1146,1106,LPC WM,male,Injury,10x_v2,1106,1221,2649,0.86,0,3.25
+P100_M_LPC_B10,498,450,LPC WM,male,Injury,10x_v2,450,1156,2520,1.1,0,3.11

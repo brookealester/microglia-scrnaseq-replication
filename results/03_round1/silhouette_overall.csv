@@ -1,0 +1,4 @@
+grouping,mean_silhouette,sd_across_subsamples
+round-1 cluster,0.039,0.001
+10x chemistry (v1 vs v2),0.218,0.001
+coarse cell type,0.48,0.013

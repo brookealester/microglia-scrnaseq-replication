@@ -1,0 +1,5 @@
+Clusters: 15; significant markers (>= 1.5-fold, BH p < 0.0001): 8241 gene-cluster pairs
+Mouse/batch-driven clusters (excluded from biology): 10 (one mouse >= 50%)
+Paper clusters matched by a biological cluster: 2a, 2b, 2c, 4, 5, 7 (homeostatic, no unique genes), 8, 9, Mono/Mac
+Paper clusters NOT matched:                    1, 3, 6
+Run time: 2.9 min

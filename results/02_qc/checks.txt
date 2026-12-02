@@ -1,0 +1,9 @@
+Samples:                         41
+Cells in files:                  98,753
+Cells after >=650-gene filter:   80,356   (paper, after also removing non-microglia: 76,149)
+Genes in union of files:         20,579
+Genes detected in >=20 cells:    15,423
+Median genes / UMIs per cell:    1073 / 2155
+Median % mito:                   0.44   (cells >10%: 0.00%)
+Doublets called (not removed):   3,140 (3.9%)
+Figure marker genes present:     22 / 22 

@@ -1,0 +1,16 @@
+cluster,paper_match,by_gene,gene_fold,gene_pct,r1_type,n_cells,n_mice,top_mouse,top_mouse_pct,mice_for_80pct,flag,use_for_biology,Ddx3y,Eif2s3y,Kdm5d,Uty,Xist,main_condition
+0,"7 (homeostatic, no unique genes)",,,,Microglia,22893,31,P30_male_3,9.3,13,"",TRUE,0.081,0.152,0.028,0.026,0.196,P100
+1,"7 (homeostatic, no unique genes)",,,,Microglia,8578,22,P4_M_A5,18.1,7,"",TRUE,0.026,0.069,0.008,0.01,0.262,P4/P5
+2,5,Hmox1,4.67,0.302,Microglia,8374,20,E14_F_B12,16.9,7,"",TRUE,0.027,0.054,0.007,0.006,0.347,E14.5
+3,"7 (homeostatic, no unique genes)",,,,Microglia,7082,26,P100_Male_1,12.3,11,"",TRUE,0.103,0.114,0.023,0.031,0.22,P100
+4,2a,Rrm2,7.43,0.375,Microglia,5211,22,E14_F_B12,9.4,12,"",TRUE,0.027,0.067,0.007,0.008,0.321,E14.5
+5,9,Ifi27l2a,2.49,0.331,Microglia,5000,30,Old_male_4,17,12,"",TRUE,0.082,0.178,0.028,0.035,0.16,P540
+6,2b,Ube2c,17.74,0.738,Microglia,4571,17,E14_F_B12,15.9,7,"",TRUE,0.03,0.071,0.011,0.007,0.347,E14.5
+7,4,Spp1,42.44,0.947,Microglia,3289,17,P4_M_A5,16.4,6,"",TRUE,0.038,0.097,0.011,0.009,0.244,P4/P5
+8,9,Ifi27l2a,24.12,0.763,Microglia,3137,41,P100_M_LPC_A4,30.3,7,"",TRUE,0.129,0.223,0.034,0.047,0.055,LPC WM
+9,2b,Ube2c,14.53,0.696,Microglia,2762,31,P4_F_B3,16.1,7,"",TRUE,0.031,0.074,0.009,0.012,0.333,P4/P5
+10,"7 (homeostatic, no unique genes)",,,,Microglia,2543,24,P100_M_B5,83.6,1,one mouse >= 50%,FALSE,0.192,0.232,0.063,0.072,0.034,Control WB
+11,8,Ccl4,27.84,0.542,Microglia,2057,28,Old_male_1,31.8,6,"",TRUE,0.124,0.19,0.037,0.055,0.03,P540
+12,2c,Cenpa,9.78,0.63,Microglia,1043,27,P4_M_A5,13.3,8,"",TRUE,0.026,0.066,0.005,0.002,0.184,P4/P5
+13,Mono/Mac,Lyve1,710.63,0.261,MonoMac,781,32,E14_M_B9,12.3,11,"",TRUE,0.058,0.088,0.014,0.012,0.201,E14.5
+14,Mono/Mac,H2-Aa,1844.29,0.859,MonoMac,594,25,Old_male_4,22.4,8,"",TRUE,0.108,0.205,0.03,0.044,0.172,P540

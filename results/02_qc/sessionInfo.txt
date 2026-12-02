@@ -1,0 +1,71 @@
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United States.utf8 
+[2] LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices datasets  utils     methods  
+[8] base     
+
+other attached packages:
+ [1] patchwork_1.3.2             ggplot2_4.0.3              
+ [3] BiocParallel_1.46.0         scDblFinder_1.26.9         
+ [5] SingleCellExperiment_1.34.0 SummarizedExperiment_1.42.0
+ [7] Biobase_2.72.0              GenomicRanges_1.64.0       
+ [9] Seqinfo_1.2.0               IRanges_2.46.0             
+[11] S4Vectors_0.50.3            BiocGenerics_0.58.1        
+[13] generics_0.1.4              MatrixGenerics_1.24.0      
+[15] matrixStats_1.5.0           Seurat_6.0.0               
+[17] SeuratObject_5.4.0          sp_2.2-4                   
+[19] Matrix_1.7-6                data.table_1.18.6.1        
+
+loaded via a namespace (and not attached):
+  [1] RColorBrewer_1.1-3       jsonlite_2.0.0           magrittr_2.0.5          
+  [4] ggbeeswarm_0.7.3         farver_2.1.2             BiocIO_1.22.0           
+  [7] vctrs_0.7.3              Rsamtools_2.28.0         RCurl_1.98-1.20         
+ [10] S4Arrays_1.12.1          curl_8.1.0               BiocNeighbors_2.6.0     
+ [13] xgboost_3.2.1.1          SparseArray_1.12.3       sctransform_0.4.3       
+ [16] parallelly_1.50.0        KernSmooth_2.23-26       ica_1.0-3               
+ [19] plyr_1.8.9               GenomicAlignments_1.48.0 igraph_2.3.4            
+ [22] lifecycle_1.0.5          pkgconfig_2.0.3          rsvd_2.0.0              
+ [25] R6_2.6.1                 future_1.82.0            scater_1.40.2           
+ [28] dqrng_0.4.1              RSpectra_0.16-2          irlba_2.4.1             
+ [31] beachmat_2.28.0          labeling_0.4.3           progressr_1.1.0         
+ [34] httr_1.4.9               abind_1.4-8              compiler_4.6.1          
+ [37] withr_3.0.3              S7_0.2.2                 viridis_0.6.5           
+ [40] fastDummies_1.7.6        R.utils_2.13.0           MASS_7.3-65             
+ [43] DelayedArray_0.38.2      rjson_0.2.23             bluster_1.22.0          
+ [46] tools_4.6.1              vipor_0.4.7              beeswarm_0.4.0          
+ [49] future.apply_1.21.0      R.oo_1.27.1              glue_1.8.1              
+ [52] restfulr_0.0.17          grid_4.6.1               Rtsne_0.17              
+ [55] cluster_2.1.8.2          reshape2_1.4.5           gtable_0.3.6            
+ [58] R.methodsS3_1.8.2        BiocSingular_1.28.1      ScaledMatrix_1.20.0     
+ [61] metapod_1.20.0           XVector_0.52.0           RcppAnnoy_0.0.23        
+ [64] ggrepel_0.9.8            RANN_2.6.3               pillar_1.11.1           
+ [67] stringr_1.6.0            spam_2.11-4              RcppHNSW_0.7.0          
+ [70] limma_3.68.5             dplyr_1.2.1              lattice_0.22-9          
+ [73] renv_1.3.1               rtracklayer_1.72.0       tidyselect_1.2.1        
+ [76] locfit_1.5-9.12          Biostrings_2.80.2        scuttle_1.22.0          
+ [79] pbapply_1.7-5            gridExtra_2.3.1          scrapper_1.6.3          
+ [82] edgeR_4.10.7             scattermore_1.2          pls_2.9-0               
+ [85] statmod_1.5.2            stringi_1.8.9            UCSC.utils_1.8.0        
+ [88] yaml_2.3.12              codetools_0.2-20         cigarillo_1.2.1         
+ [91] tibble_3.3.1             BiocManager_1.30.27      cli_3.6.6               
+ [94] uwot_0.2.5               Rcpp_1.1.2               GenomeInfoDb_1.48.0     
+ [97] globals_0.20.0           png_0.1-9                XML_3.99-0.25           
+[100] parallel_4.6.1           dotCall64_1.2            scran_1.40.0            
+[103] bitops_1.1-0             listenv_1.1.0            viridisLite_0.4.3       
+[106] scales_1.4.0             ggridges_0.5.7           crayon_1.5.3            
+[109] rlang_1.3.0              cowplot_1.2.0           

@@ -1,0 +1,10 @@
+condition,experiment,chemistry,in_fig1,n_samples,male,female,cells,cells_ge650
+E14.5,Development_v1,10x_v1,TRUE,8,4,4,24112,19284
+P4/P5,Development_v1,10x_v1,TRUE,8,4,4,25728,17770
+P30,Juvenile_Adult_Aged,10x_v2,TRUE,4,4,0,9791,8678
+P100,Juvenile_Adult_Aged,10x_v2,TRUE,8,4,4,17686,15808
+P540,Juvenile_Adult_Aged,10x_v2,TRUE,4,4,0,8077,7136
+Control WB,Injury,10x_v2,TRUE,3,3,0,7841,6505
+Saline WM,Injury,10x_v2,TRUE,3,3,0,2724,2510
+LPC WM,Injury,10x_v2,TRUE,3,3,0,2794,2665
+P5_percoll_test,Percoll_test,10x_v2,FALSE,6,0,6,15297,14474

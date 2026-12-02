@@ -1,0 +1,2 @@
+cluster,keep,reason
+20,FALSE,"on contaminant island; high microglia AND neuron scores (1.76 / 1.00); 11.6% scDblFinder doublets; likely microglia-neuron doublets (user decision 2026-12-01)"

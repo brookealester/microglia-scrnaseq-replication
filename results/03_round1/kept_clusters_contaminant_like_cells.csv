@@ -1,0 +1,10 @@
+score,cells_score_ge1_in_kept_clusters
+score_Neuron,21
+score_Astrocyte,1
+score_Oligo_OPC,1
+score_Endothelial,13
+score_Mural,0
+score_Neutrophil,41
+score_B_cell,13782
+score_Erythroid,45
+score_ChoroidEpend,887

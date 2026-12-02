@@ -1,0 +1,24 @@
+r1_cluster,n_cells,pct_of_all,median_genes,pct_v1,pct_doublet,main_condition,score_Microglia,score_MonoMac,score_Neuron,score_Astrocyte,score_Oligo_OPC,score_Endothelial,score_Mural,score_Neutrophil,score_B_cell,score_Erythroid,score_ChoroidEpend,proposed_type,keep,reason
+0,13933,17.34,1203,0,2.4,P100,3.072,0.007,0.002,0.172,0.01,0.024,0,0,0.24,0.002,0.001,Microglia,TRUE,automatic rule
+1,10108,12.58,1034,0,1.7,P100,3.019,0.007,0.001,0.154,0.009,0.031,0,0,0.201,0.007,0.001,Microglia,TRUE,automatic rule
+2,8823,10.98,967,99.9,3.7,E14.5,2.183,0.037,0.073,0.004,0.004,0.019,0.003,0,0.424,0.069,0.094,Microglia,TRUE,automatic rule
+3,5351,6.66,800,100,2.1,P4/P5,2.45,0.031,0.012,0.025,0.004,0.015,0.001,0,0.569,0.002,0.002,Microglia,TRUE,automatic rule
+4,5125,6.38,1053,99.7,6.8,E14.5,2.288,0.033,0.045,0.012,0.003,0.021,0.001,0.001,0.432,0.034,0.044,Microglia,TRUE,automatic rule
+5,4989,6.21,941,0,2.1,Control WB,2.97,0.005,0.001,0.154,0.007,0.023,0,0,0.171,0.001,0,Microglia,TRUE,automatic rule
+6,4965,6.18,1165,0.1,4,P540,2.705,0.014,0.001,0.149,0.009,0.016,0,0,0.154,0.002,0.001,Microglia,TRUE,automatic rule
+7,4302,5.35,1302,100,8.3,E14.5,2.051,0.034,0.071,0.003,0.003,0.016,0.002,0.001,0.332,0.061,0.078,Microglia,TRUE,automatic rule
+8,4099,5.1,1228,2.9,4.3,LPC WM,2.611,0.014,0.003,0.139,0.009,0.016,0,0,0.172,0.002,0.011,Microglia,TRUE,automatic rule
+9,3410,4.24,1238.5,99.9,7,P4/P5,1.88,0.047,0.016,0.013,0.005,0.007,0,0.01,0.531,0.002,0.004,Microglia,TRUE,automatic rule
+10,3390,4.22,787,100,2.9,P4/P5,2.535,0.021,0.015,0.019,0.004,0.012,0.001,0,0.646,0.003,0.003,Microglia,TRUE,automatic rule
+11,2579,3.21,1504,0,2.9,Control WB,3.319,0.025,0,0.207,0.012,0.064,0,0,0.241,0,0,Microglia,TRUE,automatic rule
+12,2563,3.19,1055,98.5,7.8,P4/P5,2.379,0.052,0.016,0.014,0.004,0.011,0,0.002,0.458,0.002,0.003,Microglia,TRUE,automatic rule
+13,1247,1.55,1112,0,2.5,P100,2.959,0.009,0.002,0.168,0.007,0.029,0,0,0.2,0.001,0.002,Microglia,TRUE,automatic rule
+14,918,1.14,914,99.9,3.2,E14.5,0.178,0.005,2.016,0.006,0.011,0.004,0.01,0,0.014,0.103,0.186,Neuron,FALSE,automatic rule
+15,907,1.13,1042,100,3.6,E14.5,0.21,0.003,1.468,0.06,0.016,0.007,0.01,0.003,0.016,0.099,0.21,Neuron,FALSE,automatic rule
+16,879,1.09,820,98.5,2,P4/P5,2.289,0.048,0.023,0.011,0.001,0.01,0,0,0.602,0.006,0.002,Microglia,TRUE,automatic rule
+17,787,0.98,1258,92.6,13.7,E14.5,0.97,0.789,0.059,0.005,0.01,0.014,0.002,0.04,0.559,0.04,0.039,MonoMac,TRUE,automatic rule
+18,782,0.97,1069,0,1.7,LPC WM,2.684,0.013,0,0.162,0.009,0.049,0,0,0.214,0,0,Microglia,TRUE,automatic rule
+19,583,0.73,1132,0.2,21.6,P540,1.716,1.126,0.004,0.054,0.014,0.009,0,0,0.19,0.002,0.002,MonoMac,TRUE,automatic rule
+20,294,0.37,923.5,99.3,11.6,E14.5,1.758,0.024,1.004,0.015,0.013,0.022,0.013,0,0.283,0.06,0.116,Microglia,FALSE,override: on contaminant island; high microglia AND neuron scores (1.76 / 1.00); 11.6% scDblFinder doublets; likely microglia-neuron doublets (user decision 2026-12-01)
+21,254,0.32,1192,99.2,3.1,E14.5,0.384,0.006,1.977,0.242,0.033,0.059,0.106,0.001,0.018,0.216,0.803,ChoroidEpend,FALSE,automatic rule
+22,68,0.08,1196.5,100,5.9,E14.5,0.396,0.012,0.422,0.029,0.013,1.559,1.286,0,0.055,1.248,0.197,Endothelial,FALSE,automatic rule
