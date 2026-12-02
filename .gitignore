@@ -1,0 +1,15 @@
+# Large or local files (re-created by running the pipeline)
+data/raw_geo/
+data/processed/
+logs/
+**/pdf/
+*.rds
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
+~$*
