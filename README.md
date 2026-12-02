@@ -241,6 +241,6 @@ data/raw_geo/        GEO count matrices + SOFT file (downloaded by step 01; not 
 data/sample_metadata.csv   one row per sample (condition, sex, batch, chemistry, in_fig1, ...)
 results/NN_*/        tables, 300-dpi PNG figures, sessionInfo.txt per step (PDF copies made locally)
 arc/                 Cell Ranger on Virginia Tech's ARC cluster (Slurm scripts + how-to)
-template/            Sham vs mTBI analysis template (T1-T4) + rehearsal on Saline vs LPC
+template/            future analysis template + rehearsal on Saline vs LPC
 renv.lock            exact package versions
 ```
