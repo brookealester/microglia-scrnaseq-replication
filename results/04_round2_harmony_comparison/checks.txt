@@ -1,0 +1,12 @@
+Cells (microglia + Mono/Mac):   77,915   paper: 76,149
+Round-2 clusters (res 0.8, 40 PCs, Harmony by sample_id): 15   paper: 13 + Mono/Mac
+Silhouette (mean of 3 x 6,000-cell subsamples):
+  PCA (no correction)    round-2 cluster           0.064
+  PCA (no correction)    10x chemistry             0.251
+  PCA (no correction)    condition (age/injury)   -0.018
+  PCA (no correction)    mouse (sample)           -0.046
+  Harmony                round-2 cluster           0.075
+  Harmony                10x chemistry             0.268
+  Harmony                condition (age/injury)   -0.052
+  Harmony                mouse (sample)           -0.089
+Total run time: 24.9 min (tSNE single-threaded)

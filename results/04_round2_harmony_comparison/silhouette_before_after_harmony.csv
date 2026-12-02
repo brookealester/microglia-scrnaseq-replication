@@ -1,0 +1,9 @@
+space,grouping,mean_silhouette,sd
+PCA (no correction),round-2 cluster,0.064,0.003
+PCA (no correction),10x chemistry,0.251,0.003
+PCA (no correction),condition (age/injury),-0.018,0.003
+PCA (no correction),mouse (sample),-0.046,0.003
+Harmony,round-2 cluster,0.075,0.003
+Harmony,10x chemistry,0.268,0.003
+Harmony,condition (age/injury),-0.052,0.002
+Harmony,mouse (sample),-0.089,0.003

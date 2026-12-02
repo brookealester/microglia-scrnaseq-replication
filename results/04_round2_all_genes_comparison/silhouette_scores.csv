@@ -1,0 +1,5 @@
+space,grouping,mean_silhouette,sd
+PCA (no correction),round-2 cluster,0.061,0.001
+PCA (no correction),10x chemistry,0.251,0.003
+PCA (no correction),condition (age/injury),-0.018,0.003
+PCA (no correction),mouse (sample),-0.046,0.003

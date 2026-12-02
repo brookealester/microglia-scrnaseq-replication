@@ -1,0 +1,9 @@
+stage,minutes
+loaded step 03 output,0.1
+"normalised, scaled, PCA",0.7
+uncorrected UMAP,2.9
+Harmony,3.6
+clusters + Harmony UMAP,6.7
+tSNE,21.3
+silhouette scores,24
+figures,24.9

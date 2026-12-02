@@ -1,0 +1,42 @@
+sample_id,sex,condition,cells,pct_Xist,pct_Y
+E14_F_B10,female,E14.5,2125,74.6,0
+E14_F_B12,female,E14.5,2770,57.8,0
+E14_F_B6,female,E14.5,1952,53.2,0
+E14_F_C1,female,E14.5,2392,65.6,0
+E14_M_B11,male,E14.5,1880,0.1,26.7
+E14_M_B7,male,E14.5,1948,0,21.6
+E14_M_B8,male,E14.5,2078,0,17.8
+E14_M_B9,male,E14.5,1858,0.1,18.5
+P4_F_A6,female,P4/P5,2782,68.4,0
+P4_F_B3,female,P4/P5,2565,35.7,0
+P4_F_B4,female,P4/P5,2181,50.5,0
+P4_M_A4,male,P4/P5,2102,0,23.3
+P4_M_A5,male,P4/P5,3069,0,21.7
+P4_M_B5,male,P4/P5,2527,0,18.8
+P5_F_A2,female,P4/P5,895,88.9,0
+P5_M_A1,male,P4/P5,1494,0.1,25
+P30_Male_1,male,P30,1812,0,33
+P30_Male_2,male,P30,1747,0,30.9
+P30_male_3,male,P30,2668,0,32.8
+P30_male_4,male,P30,2451,0,36.7
+P100_Male_1,male,P100,1937,0.1,35.9
+P100_Male_2,male,P100,1565,0.2,33.3
+P100_female_1,female,P100,1781,92.4,0.1
+P100_female_2,female,P100,1718,91.4,0
+P100_female_3,female,P100,1864,89.7,0
+P100_female_4,female,P100,2577,90.8,0
+P100_male_3,male,P100,2102,0,33.7
+P100_male_4,male,P100,2263,0,33.5
+Old_male_1,male,P540,1118,0,37.1
+Old_male_2,male,P540,822,0,36
+Old_male_3,male,P540,2553,0.1,30.6
+Old_male_4,male,P540,2641,0,31.7
+P100_M_A1,male,Control WB,1894,0,27.2
+P100_M_A2,male,Control WB,1991,0,25.5
+P100_M_B5,male,Control WB,2620,0,47.9
+P100_M_SALINE_A3,male,Saline WM,1131,0,35.5
+P100_M_SALINE_A5,male,Saline WM,974,0,37.2
+P100_M_SALINE_B9,male,Saline WM,404,0,34.9
+P100_M_LPC_A4,male,LPC WM,1109,0,43.3
+P100_M_LPC_A6,male,LPC WM,1105,0,35.7
+P100_M_LPC_B10,male,LPC WM,450,0,43.8
