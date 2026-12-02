@@ -1,6 +1,6 @@
 # Microglia single-cell RNA-seq: replicating Hammond et al. 2019 (Fig 1 + Fig 2C)
 
-Built by Brooke A. Lester (Neuroscience PhD, Virginia Tech).
+Built by Brooke A. Lester.
 
 **Goal:** build and test a single-cell pipeline by replicating Figure 1 (A–G) and Figure 2C of
 Hammond, T. R. et al. (2019). Single-cell RNA sequencing of microglia throughout the mouse lifespan and in
@@ -80,7 +80,7 @@ keeps cloud-synced folders from syncing thousands of package files.
 | P5 Percoll test (excluded) | Percoll_test | v2 | 6 | 0 / 6 | 15,297 | 14,474 |
 
 Notes:
-- The paper's 76,149 cells is **after** removing non-microglial cell types, so the 80,356 cells that pass
+- The paper's 76,149 cells is **after** removing non-microglial cell types (neurons, etc), so the 80,356 cells that pass
   the 650-gene filter are the right ballpark.
 - **Chemistry is a batch variable:** GEO's processing notes say samples 1–16 (E14.5, P4, P5) used 10x v1
   and samples 17–47 used v2. Chemistry is therefore confounded with age (all the young samples are v1), so
