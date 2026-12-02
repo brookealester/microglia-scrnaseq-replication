@@ -18,7 +18,7 @@
 #   into the microglia. The chemistry/batch make-up of each cluster is reported so
 #   we can see whether this was safe.
 #
-# Removal decision (a PROPOSAL, review it before trusting it):
+# Removal decision:
 #   For each cell type below, score = mean log-expression of its marker genes per cell.
 #   A cluster is called a contaminant when one non-microglial, non-Mono/Mac score is
 #   (a) >= 0.3 on average in the cluster, (b) >= 4x that score's median across
