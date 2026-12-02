@@ -10,8 +10,7 @@ https://doi.org/10.1016/j.immuni.2018.11.004. The same pipeline is set up to run
 
 - **Data:** GEO **GSE121654** (SRA PRJNA498043). We start from the authors' Cell Ranger 1.2 count
   matrices (`*.dge.txt.gz`, 137 MB, downloaded by step 01), not FASTQ (see "Why not FASTQ" below).
-- **Compute:** a Windows laptop (15 GB RAM, R 4.6.1). Cell Ranger, when needed, runs on Virginia Tech's
-  ARC cluster (`arc/`).
+- **Compute:** a Windows laptop (15 GB RAM, R 4.6.1). Cell Ranger, when needed, runs on a Slurm HPC cluster (hpc/).
 
 ## How to reproduce
 
@@ -39,7 +38,7 @@ Large intermediate objects (Seurat `.rds`, up to ~1 GB) go to a work folder outs
 | 05 | `05_cluster_markers.R` | Cluster markers (>= 1.5-fold, BH p < 1e-4); proposed match to paper clusters; mouse/batch flags; sex-gene check | Done (2.9 min) | Matched 2a, 2b, 2c, 4, 7, 8, 9, Mono/Mac; not 1, 6; 3 vs 5 unclear (see below) |
 | 06 | `06_figure_panels.R` | Figure panels 1B, 1C, 1E-G on the final tSNE (paper's YlOrBr scale; fold change vs paper per gene) | Done (~3 min) | Yes for layout, canonical genes and cluster genes; fold changes see below |
 | 07 | `07_proportions.R` | % cells per cluster by condition (Fig 1D) with two-way ANOVA + Tukey (paper) and propeller (per-mouse); proportion of sample counts for Ms4a7/Ccr1/Ms4a6c (Fig 2C) | Done (~1 min) | Yes: same age/injury pattern as Fig 1D; Ms4a7 microglia signal at E14.5 (Fig 2C) |
-| 08 | `arc/` + `template/` | Reusable template for Sham vs mTBI: Cell Ranger on ARC (`arc/README_ARC.md`); R template T1-T4 (QC, cleaning, mapping to the paper's states, propeller + pseudobulk DESeq2; `template/README.md`) | R template done and rehearsed; ARC Cell Ranger rehearsal in progress | Rehearsal (Saline vs LPC) recovers the known result: interferon state 9 8x higher after LPC (FDR 0.001) |
+| 08 | `hpc/` + `template/` | Reusable template for later: Cell Ranger on a Slurm cluster (`hpc/README_ARC.md`); R template T1-T4 (QC, cleaning, mapping to the paper's states, propeller + pseudobulk DESeq2; `template/README.md`) | R template done and rehearsed; Cell Ranger rehearsal in progress | Rehearsal (Saline vs LPC) recovers the known result: interferon state 9 8x higher after LPC (FDR 0.001) |
 
 ## Software versions (reproducibility)
 
@@ -232,7 +231,7 @@ The one-mouse batch cluster (2,543 cells) is left out; 75,372 cells used.
 - About 320–500 GB of reads (188 runs). Cell Ranger is Linux-only and needs about 64 GB RAM, so it can't run locally.
 - The paper's figures were made from these exact Cell Ranger 1.2 matrices; re-aligning would add differences
   unrelated to the analysis we're testing.
-- Plan instead: rehearse Cell Ranger on ARC with a small modern 10x v3 mouse dataset (step 08).
+- Plan instead: rehearse Cell Ranger on an HPC cluster with a small modern 10x v3 mouse dataset (step 08).
 
 ## Folder layout
 ```
@@ -240,7 +239,7 @@ scripts/             numbered scripts (run from this folder: Rscript scripts/NN_
 data/raw_geo/        GEO count matrices + SOFT file (downloaded by step 01; not in the repository)
 data/sample_metadata.csv   one row per sample (condition, sex, batch, chemistry, in_fig1, ...)
 results/NN_*/        tables, 300-dpi PNG figures, sessionInfo.txt per step (PDF copies made locally)
-arc/                 Cell Ranger on Virginia Tech's ARC cluster (Slurm scripts + how-to)
+hpc/                 Cell Ranger on a Slurm HPC cluster (scripts + how-to)
 template/            future analysis template + rehearsal on Saline vs LPC
 renv.lock            exact package versions
 ```
